@@ -41,7 +41,8 @@ I specialize in modern JavaScript frameworks and love turning ideas into real-wo
 </p>
 
 ---
-
+### :fire: Streaks 
+[![GitHub Streak](https://streak-stats.demolab.com?user=CoderSantosh1&theme=dark)](https://git.io/streak-stats)
 ## 🛠️ Tech Stack
 
 ### 🚀 Frontend
